@@ -17,7 +17,7 @@ The paper formulates job routing across M parallel servers as a multi-armed band
 | UCPK (learned ordering) | 517 ± 77 | O(log³ T), Theorem 2 |
 | Static (LP solution to P) | 3406 ± 1055 | Θ(√T), Proposition 5 |
 
-The Static policy's regret tracks the 34√T reference closely, empirically confirming the Θ(√T) lower bound. UCPK pays ~22% regret overhead over the oracle Priority-K for learning utilities online, and achieves 6.6x lower regret than the static LP baseline.
+The Static policy's regret tracks the √T reference closely, empirically confirming the Θ(√T) lower bound. UCPK pays ~22% regret overhead over the oracle Priority-K for learning utilities online, and achieves 6.6x lower regret than the static LP baseline.
 
 ## Methodology Notes
 
